@@ -40,7 +40,9 @@ Example: Being a turtle. A turtle can't stop being a turtle.
 
 ===Non-rigid: Semi-rigid===
 
-The property is essential to some instances but not all of them (example?).
+The property is essential to some instances but not all of them.
+
+Example: Some turtles were born to disco dance - to those turtles, this property is essential. To other turtles, disco dancing is possible but not essential (especially when attracted by the growing popularity of the acid house scene).
 
 ===Non-rigid: Anti-rigid===
 
