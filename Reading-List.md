@@ -1,0 +1,4 @@
+* [Semantic Similarity in Biomedical Ontologies](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000443) - A good introduction to semantic similarity, and overview/comparison of common methods
+* [Mouse model phenotypes provide information about human drug targets](http://bioinformatics.oxfordjournals.org/content/30/5/719)
+* [Informal Introduction to OntoClean](https://noppa.aalto.fi/noppa/kurssi/as-75.4700/materiaali/AS-75_4700_overview_of_ontoclean.pdf)
+* [Network Biology: Understanding The Cell's Functional Organisation](http://www.nature.com/nrg/journal/v5/n2/full/nrg1272.html)
