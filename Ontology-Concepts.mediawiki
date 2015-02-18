@@ -1,10 +1,10 @@
-==Properties==
+=Properties=
 
 Meaning or intentions
 
 Example: "Being a turtle"
 
-==Classes== 
+=Classes=
 
 An extension of properties, the set of entities which exhibit that 
 property. Members of this class are instances of that property. 
@@ -15,14 +15,14 @@ red-eared sliders or musk turtles), or tortoises which are also technically
 turtles depending on the language you're using) are all entities which share the
 property of 'being a turtle.'
 
-==Subsumption==
+=Subsumption=
 
 To say that one class is necessarily another. Or, there are no instances of
 property B that do not also satisfy property A.
 
-==Metaproperties==
+=Metaproperties=
 
-===Rigidity===
+==Rigidity==
 
 Every property should be marked with its rigidity: either rigid or non rigid
 (which is distinguished between two types).
@@ -32,17 +32,17 @@ property is non-essential it may be false while the rigid (essential) property
 cannot change. Example: A student (anti-rigid) cannot subsume human (rigid),
 since it is not essential that all humans are students.
 
-====Rigid====
+===Rigid===
 
 Instances of this property cannot change this property. It is essential to them.
 
 Example: Being human. A human can't stop being a human.
 
-====Non-rigid: Semi-rigid====
+===Non-rigid: Semi-rigid===
 
 The property is essential to some instances but not all of them (example?).
 
-====Non-rigid: Anti-rigid====
+===Non-rigid: Anti-rigid===
 
 The property is non-essential to all instances.
 
