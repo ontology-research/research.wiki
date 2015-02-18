@@ -1,0 +1,1 @@
+Hello, this is a Wiki about ontologies and things.
