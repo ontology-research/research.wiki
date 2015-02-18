@@ -1,8 +1,6 @@
-=Common Concepts in Ontologies=
-
 ==Properties==
 
-Meaning or intentions                                                                                                                                                                             
+Meaning or intentions
 
 Example: "Being a turtle"
 
