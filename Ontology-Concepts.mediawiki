@@ -29,14 +29,14 @@ Every property should be marked with its rigidity: either rigid or non rigid
 
 Anti-rigid properties cannot subsume rigid properties, since the anti-rigid
 property is non-essential it may be false while the rigid (essential) property
-cannot change. Example: A student (anti-rigid) cannot subsume human (rigid),
-since it is not essential that all humans are students.
+cannot change. Example: A bad turtle (anti-rigid) cannot subsume turtle (rigid),
+since it is not essential that all turtles are bad.
 
 ===Rigid===
 
 Instances of this property cannot change this property. It is essential to them.
 
-Example: Being human. A human can't stop being a human.
+Example: Being a turtle. A turtle can't stop being a turtle.
 
 ===Non-rigid: Semi-rigid===
 
@@ -46,5 +46,5 @@ The property is essential to some instances but not all of them (example?).
 
 The property is non-essential to all instances.
 
-Example: Being a student. All students can stop being students, if they really
+Example: Being a bad turtle. All bad turtles can stop being bad turtles, if they really
 want to.
